@@ -1,5 +1,6 @@
 import { rest } from 'msw'
-import { tasks, Task } from '../data/tasks.data'
+import { tasks } from '../data/tasks.data'
+import type { Task } from '../data/tasks.data'
 import { getUserFromAuthHeader } from '../utils/auth'
 
 let lastId = tasks.length
